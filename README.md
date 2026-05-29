@@ -1,4 +1,4 @@
-# ScolarSync
+# ScholarSync
 
 A student companion app with AI chat assistant.
 
